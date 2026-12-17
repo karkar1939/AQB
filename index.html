@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Clear, current air-quality information for Bishkek and its agglomeration." />
+    <title>Air Quality Bishkek</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="home">
+    <div class="atmosphere" aria-hidden="true">
+      <div class="sun-glow"></div>
+      <div class="smog smog-one"></div>
+      <div class="smog smog-two"></div>
+      <div class="smog smog-three"></div>
+      <div class="cursor-clear"></div>
+      <div class="critical-edge"></div>
+    </div>
+
+    <header class="site-header shell">
+      <a class="brand" href="index.html" aria-label="Air Quality Bishkek home">
+        <svg class="brand-mark" viewBox="0 0 40 34" role="img" aria-label="Air Quality Bishkek mark"><path class="mark-frame" d="M3 2.75h34v28.5H3z"/><path class="mark-mountain" d="M5 23.5 13.4 13l5.2 6.1 5.7-8.2L35 25.5v3H5z"/><path class="mark-air" d="M6.5 8.5h9M19 8.5h14M8.5 28.5h7"/></svg>
+        <span>Air Quality<br />Bishkek</span>
+      </a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a class="nav-link active" href="index.html" data-i18n="nav.current">Current</a>
+        <a class="nav-link" href="history.html" data-i18n="nav.history">History</a>
+        <a class="nav-link" href="why.html" data-i18n="nav.why">Why it changes</a>
+        <a class="nav-link" href="about.html" data-i18n="nav.about">About</a>
+      </nav>
+      <div class="header-actions">
+        <button class="language-button" type="button" data-language="ru" aria-label="Switch language">RU</button>
+        <button class="menu-button" type="button" aria-label="Open navigation" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero shell" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <p class="location-line"><span class="location-dot"></span><span data-i18n="location">Bishkek & agglomeration</span></p>
+          <h1 id="page-title" data-i18n="hero.title">How is the air<br />right now?</h1>
+          <p class="hero-intro" data-i18n="hero.intro">A clear view of the air around you, updated from the latest available model data.</p>
+        </div>
+
+        <div class="status-panel" data-status-level="loading" aria-live="polite">
+          <div class="status-topline">
+            <span class="status-label" data-i18n="status.label">Current condition</span>
+            <span class="freshness"><span class="freshness-dot"></span><span data-status-freshness data-i18n="status.loading">Loading live data</span></span>
+          </div>
+          <div class="status-reading">
+            <div>
+              <span class="status-value" data-aqi>—</span>
+              <span class="status-unit">EU AQI</span>
+            </div>
+            <div class="status-meaning">
+              <span class="status-level-number" data-level-number>—</span>
+              <span class="status-level-name" data-level-name data-i18n="status.loadingShort">Loading</span>
+            </div>
+          </div>
+          <div class="status-scale" aria-label="Five-level air quality scale">
+            <span class="scale-bar level-1"></span><span class="scale-bar level-2"></span><span class="scale-bar level-3"></span><span class="scale-bar level-4"></span><span class="scale-bar level-5"></span>
+          </div>
+          <div class="status-footer">
+            <span data-status-summary data-i18n="status.wait">Waiting for the latest reading.</span>
+            <time data-updated>—</time>
+          </div>
+        </div>
+      </section>
+
+      <section class="dashboard shell" aria-label="Current air quality details">
+        <div class="section-heading">
+          <h2 data-i18n="details.title">What is in the air</h2>
+          <button class="text-button" type="button" data-open-info="metrics"><span data-i18n="details.explain">How to read this</span><span aria-hidden="true">↗</span></button>
+        </div>
+        <div class="metrics-grid" data-metrics>
+          <article class="metric-item">
+            <div class="metric-name"><span>PM2.5</span><button class="info-button" type="button" data-metric-info="pm2_5" aria-label="What is PM2.5">i</button></div>
+            <div class="metric-number"><span data-metric="pm2_5">—</span><small>μg/m³</small></div>
+            <p data-i18n="metric.pm25">Fine particles that can travel deep into the lungs.</p>
+          </article>
+          <article class="metric-item">
+            <div class="metric-name"><span>PM10</span><button class="info-button" type="button" data-metric-info="pm10" aria-label="What is PM10">i</button></div>
+            <div class="metric-number"><span data-metric="pm10">—</span><small>μg/m³</small></div>
+            <p data-i18n="metric.pm10">Larger airborne particles such as dust and smoke.</p>
+          </article>
+          <article class="metric-item">
+            <div class="metric-name"><span>NO₂</span><button class="info-button" type="button" data-metric-info="nitrogen_dioxide" aria-label="What is nitrogen dioxide">i</button></div>
+            <div class="metric-number"><span data-metric="nitrogen_dioxide">—</span><small>μg/m³</small></div>
+            <p data-i18n="metric.no2">A gas commonly linked with combustion and traffic.</p>
+          </article>
+          <article class="metric-item">
+            <div class="metric-name"><span>CO</span><button class="info-button" type="button" data-metric-info="carbon_monoxide" aria-label="What is carbon monoxide">i</button></div>
+            <div class="metric-number"><span data-metric="carbon_monoxide">—</span><small>μg/m³</small></div>
+            <p data-i18n="metric.co">A gas produced when fuels burn without enough oxygen.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="lower-grid shell">
+        <article class="guidance-block">
+          <div class="section-heading compact"><h2 data-i18n="guidance.title">What to do today</h2><span class="level-chip" data-level-chip>—</span></div>
+          <p class="guidance-main" data-guidance-main data-i18n="guidance.loading">Guidance will appear with the live reading.</p>
+          <p class="guidance-sensitive" data-guidance-sensitive data-i18n="guidance.sensitiveLoading">Sensitive groups: waiting for the current level.</p>
+        </article>
+        <article class="weather-block">
+          <div class="section-heading compact"><h2 data-i18n="weather.title">Around the city</h2><a class="text-button" href="history.html"><span data-i18n="weather.history">See history</span><span aria-hidden="true">↗</span></a></div>
+          <div class="weather-values">
+            <div><span class="weather-number" data-weather="temperature">—</span><span>°C</span><small data-i18n="weather.temperature">temperature</small></div>
+            <div><span class="weather-number" data-weather="humidity">—</span><span>%</span><small data-i18n="weather.humidity">humidity</small></div>
+            <div><span class="weather-number" data-weather="wind_speed">—</span><span>km/h</span><small data-i18n="weather.wind">wind</small></div>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer shell">
+      <span data-i18n="footer.source">Data from Open-Meteo · CAMS ENSEMBLE</span>
+      <span data-i18n="footer.updated">Updated automatically</span>
+    </footer>
+
+    <dialog class="info-dialog" data-dialog>
+      <button class="dialog-close" type="button" data-close-dialog aria-label="Close">×</button>
+      <p class="dialog-kicker" data-dialog-kicker>Measurement</p>
+      <h2 data-dialog-title>How to read this</h2>
+      <p data-dialog-copy>Air-quality measurements show the amount of a pollutant in the air. Higher values generally mean more particles or gas is present.</p>
+    </dialog>
+    <script src="supabase-config.js" defer></script><script src="script.js" defer></script>
+  </body>
+</html>
