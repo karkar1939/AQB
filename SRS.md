@@ -41,7 +41,7 @@ The website must explain air-quality measurements in plain language and make the
 - Explanation of AQI and pollutant units.
 - Pollutant readings for PM2.5, PM10, NO₂, CO, and other available measurements.
 - Temperature, humidity, wind, and other available environmental context.
-- Seven-day and one-month charts.
+- Seven-day and one-month charts with time on the x-axis and air-quality values on the y-axis.
 - Year-to-date summary.
 - Concise health recommendations.
 - A separate educational page explaining pollution sources and local context.
@@ -79,6 +79,7 @@ The main page is the default landing page and contains:
 - Plain-language risk label.
 - Last updated time and data freshness state.
 - Current AQI, if available from the selected source.
+- A clearly dated annual world city rank for Bishkek, with the ranking source linked.
 - Current pollutant readings, including units.
 - Compact explanation of what the values mean.
 - Current health guidance.
