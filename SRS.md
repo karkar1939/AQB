@@ -79,7 +79,7 @@ The main page is the default landing page and contains:
 - Plain-language risk label.
 - Last updated time and data freshness state.
 - Current AQI, if available from the selected source.
-- A clearly dated annual world city rank for Bishkek, with the ranking source linked.
+- A live comparison of selected world capital cities using one AQI standard and a clearly linked source; state that model estimates may differ from station measurements.
 - Current pollutant readings, including units.
 - Compact explanation of what the values mean.
 - Current health guidance.
